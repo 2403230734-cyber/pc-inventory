@@ -2,7 +2,7 @@
 Inventario de componentes de PC. Cliente Vite/JavaScript Vanilla y API Django REST con JWT, SQLite, proveedores (ForeignKey), categorías (ManyToMany) y productos por usuario.
 
 ## Ejecutar en Windows (PowerShell)
-Requisitos: Python 3.10 o superior (recomendado 3.12/3.13), Node.js 22.12+ compatible con Vite 7, conexión a Internet para instalar dependencias. Abrir esta carpeta en VS Code. No hace falta Docker.
+Requisitos: Python 3.10 o superior (recomendado 3.12/3.13), Node.js 22.12+ compatible con Vite 7, conexión a Internet para instalar dependencias. Abrir esta carpeta en VS Code. 
 
 Terminal 1, desde la raíz:
 ```powershell

@@ -19,7 +19,7 @@ cd frontend
 npm install
 npm run dev -- --port 5173
 ```
-Abrir la dirección que muestra Vite (5173 a 5179 permitidos por CORS). Liberar el puerto 8000 si otro proyecto lo usa. Usuario de demostración: `demo`, contraseña inicial `PcDemo2026!` (solo para desarrollo local). Las cuentas nuevas tienen su propio inventario vacío. Los precios y proveedores de ejemplo son ficticios.
+Abrir la dirección que muestra Vite (5173 a 5179 permitidos por CORS). Usuario de demostración: `demo`, contraseña inicial `PcDemo2026!` (solo para desarrollo local). Las cuentas nuevas tienen su propio inventario vacío. Los precios y proveedores de ejemplo son ficticios.
 
 ## Pruebas y evidencias
 1. Registro con una cuenta nueva, acceso y estado vacío; luego cerrar sesión y acceder con demo para ver datos iniciales.
